@@ -60,7 +60,7 @@ Bước add và commit luôn đi song song với nhau, vì thế bạn phải co
 git commit -m "<nội dung>"
 ```
 Phần nội dung như là một cái note nho nhỏ để người cùng làm việc với bạn hiểu bạn vừa thay đổi, thêm, bớt thứ gì trong dự án của cả hai. Mặc dù phần nội dung có thể bỏ trống nhưng mình khuyên bạn nên ghi vào dù có là dự án một người để tạo thành thói quen sau này.
-### Push:
+#### Push:
 Sau khi đã upload hết lên B thì ta lại push từ B lên A. Cú pháp lần này là:
 ```
 git push origin master
