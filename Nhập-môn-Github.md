@@ -37,7 +37,7 @@ git clone <link của repo đấy>
 ```
 Ví dụ, nếu ta muốn clone project này xuống thì:
 ```
-git clone https://github.com/ketphan02/Introduce-to-Github
+git clone https://github.com/ptnksteamsclub/Introduce-to-Github
 ```
 
 ## Upload:
