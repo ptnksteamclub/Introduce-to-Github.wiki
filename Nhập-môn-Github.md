@@ -7,7 +7,7 @@ Theo Wikipedia thì Github là một kho lưu trữ mã nguồn miễn phí. Nó
 Github có rất nhiều tính năng nhưng 3 tính năng thường thấy nhất của Github là:
 ### Lưu trữ:
 Việc lưu trữ code trên Github cũng khá giống với lưu trữ văn bản hoặc hình ảnh lên Drive thôi. Nhưng Github có một khác biệt nổi trội là Github lưu trữ theo ngôn ngữ lập trình mà code của bạn viết (thật ra là nó check cái đuôi của file thôi lol).
-### Tra cứu:
+### Tham khảo:
 Có 3 thứ lập bất kì trình viên không thể thiếu: một cái máy tính, Stackoverflow, và Github. Github, như mình đã nói phía trên, cho phép bạn "lụm" code của người khác về cực kì nhanh và rẻ. Nhiều lập trình viên lão làng thường gợi ý bạn lấy code của những người đi trước thay vì chật vật tự viết lại để có được hiệu suất tốt nhất (trừ khi bạn muốn viết lại để hiểu rõ hơn hoặc luyện tư duy).
 
 **Lưu ý:** hiểu code rồi hẵng copy chứ không hiểu thì coi chừng, nổ cả dự án đấy !
